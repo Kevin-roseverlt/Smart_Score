@@ -470,8 +470,7 @@ library(rpart)
 # --- Nombre de questions max : variables DIFFÉRENTES sur un chemin ---
 
 # nb_questions() : nombre maximum de questions encore à poser à partir d'un nœud.
-# Compte les variables différentes sur le chemin le plus long vers une feuille,
-# sans les variables déjà connues (une variable n'est jamais reposée).
+# Compte les variables différentes sur le chemin le plus long vers une feuille, sans les variables déjà connues (une variable n'est jamais reposée).
 nb_questions <- function(arbre, noeud = 1, connu = NULL) {
   # Numéros des nœuds (rpart : les enfants du nœud n sont 2n et 2n+1)
   noeuds <- as.integer(rownames(arbre$frame))
@@ -487,8 +486,7 @@ nb_questions <- function(arbre, noeud = 1, connu = NULL) {
   }), 0)
 }
 
-# apprentissage() : construit l'arbre de classification puis choisit sa taille
-# par validation croisée (règle 1-SE). Renvoie l'arbre final, la classe scorée et le seuil π.
+# apprentissage() : construit l'arbre de classification puis choisit sa taille par validation croisée (règle 1-SE). Renvoie l'arbre final, la classe scorée et le seuil π.
 apprentissage <- function(data, varcible, methode = 1, nquest = 5, nind = 10,
                           groupe_cible = attr(data, "groupe_cible"),
                           K = 5, R = 5, seed = 123, graphique = TRUE, courbe = FALSE) {
@@ -657,8 +655,7 @@ poser_question <- function(v, x, lire = readline, essais = 5) {
 }
 
 ### --- Branche à suivre selon une ligne de arbre$splits ---------------------
-# direction() : indique la branche (gauche ou droite) à suivre selon la réponse,
-# en appliquant exactement la règle de coupure de rpart.
+# direction() : indique la branche (gauche ou droite) à suivre selon la réponse, en appliquant exactement la règle de coupure de rpart.
 direction <- function(arbre, l, val) {
   if (is.na(val)) return(NA)
   s <- arbre$splits[l, ]
