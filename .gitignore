@@ -6,3 +6,4 @@ rsconnect/
 *.csv
 Data/*
 !Data/.gitkeep
+!Data/README.md
