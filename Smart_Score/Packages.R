@@ -1,0 +1,13 @@
+install.packages("rpart")
+install.packages("rpart.plot")
+install.packages("readxl")
+install.packages("haven")
+install.packages("jsonlite")
+install.packages("shiny")
+
+library(rpart)
+library(rpart.plot)
+library(readxl)
+library(haven)
+library(jsonlite)
+library(shiny)

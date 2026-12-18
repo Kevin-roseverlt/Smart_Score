@@ -875,3 +875,7 @@ indiv <- file.choose()
 sortie <- parcourir_arbre(res, Anydata, indiv = indiv)
 
 
+
+
+ 
+
