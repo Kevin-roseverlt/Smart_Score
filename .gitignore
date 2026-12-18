@@ -4,4 +4,5 @@
 rsconnect/
 .DS_Store
 *.csv
-Data/
+Data/*
+!Data/.gitkeep
